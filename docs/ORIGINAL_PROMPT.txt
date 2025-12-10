@@ -1,0 +1,240 @@
+Title:
+AI Habit Coach – Frontend (React / React Native / Dark Mode)
+
+Prompt:
+Build a fully structured frontend for a mobile app called AI Habit Coach, designed for students to improve focus, reduce distractions, and build consistent study habits. The design should follow a dark-mode, minimal, tech-inspired UI. Prioritize clean layout, readable typography, and modern card-based components.
+
+Build the following screens, components, and navigations:
+
+📱 App Structure
+
+Use React or React Native with a clean folder structure.
+
+Implement:
+
+Stack Navigator for Login → App
+
+Bottom Tab Navigator for Home | Progress | Profile
+
+Support dark mode theme by default.
+
+Use flex layouts, clean spacing, and gradients/soft shadows suitable for a productivity app.
+
+🎨 Global UI Requirements
+
+Dark Mode Primary Colors:
+
+Background: #0A0A0A
+
+Card: #121212 – #1A1A1A
+
+Accent: #4C82FB (blue) or #5AFF9C (green)
+
+Rounded corners (12–20px)
+
+Shadow depth: subtle, modern
+
+Button: large, rounded, high contrast
+
+Typography: clean sans-serif (Inter / Poppins style)
+
+🧱 Screens to Build
+1️⃣ Login Screen
+
+App name + simple tagline
+
+Email, password fields
+
+“Continue” button
+
+Link: Create Account
+
+Animated or subtle glowing background element
+
+On success → navigate to Main Tabs
+
+2️⃣ Home / Dashboard Screen
+Sections:
+
+User Greeting: “Welcome back, Nithu” (placeholder)
+
+Focus Score Card: Shows:
+
+Focus Score (0–100)
+
+Discipline Score (0–100)
+
+Start Focus Session Button (large CTA)
+
+Today’s Study Goal: e.g., “40 minutes remaining”
+
+Breaks Earned: e.g., 1
+
+Quick Cards:
+
+Start Session
+
+Quick Quiz
+
+View Stats
+(with icons)
+
+Bottom Tab Navigation:
+
+Home | Progress | Profile
+
+3️⃣ Focus Session Screen
+
+Large circular countdown timer
+
+Pause / Stop buttons
+
+Motivational text: “Stay focused. You got this.”
+
+Placeholder for:
+
+Earliest AI-driven “distraction detection” indicator
+
+If timer stops → show progress summary modal
+
+4️⃣ Distraction Quiz Screen
+
+Title: “Earn Your Break”
+
+Display:
+
+3 MCQ questions (dummy for now)
+
+Clean, card-based question UI
+
+Submit button
+
+Result:
+
+Pass → “Break Unlocked”
+
+Fail → “Back to studying”
+
+5️⃣ Progress / Analytics Screen
+
+Weekly stats:
+
+Total focus minutes
+
+Sessions completed
+
+Streak counter
+
+Graph (line or bar):
+
+Daily focus score trend
+
+Cards for insights:
+
+“Peak focus time: 10 AM”
+
+“Weak zone: 4 PM”
+
+Minimalistic and data-first design
+
+6️⃣ Profile Screen
+
+User avatar + name
+
+Settings:
+
+Daily study goal
+
+Break rule: strict/normal
+
+Themes (future)
+
+Sign Out button
+
+🧩 Reusable Components
+📦 Timer Component
+
+Circular animated countdown
+
+Configurable time
+
+Auto formatting (MM:SS)
+
+📦 QuizModal Component
+
+Card showing question
+
+Options as radio buttons
+
+Submit callback
+
+Success / Fail UI
+
+📦 ScoreCard Component
+
+Title
+
+Score value
+
+Progress ring or bar
+
+Smooth animations
+
+📦 Analytics Graph Component
+
+Accepts dummy JSON data
+
+Shows weekly focus trend
+
+Smooth transitions
+
+🔌 Integration Placeholders
+
+(Just prepare empty handlers; backend integration later)
+
+startSession()
+
+endSession()
+
+updateFocusScore()
+
+submitQuizAnswers()
+
+fetchUserStats()
+
+fetchDashboardData()
+
+All functions should be connected inside provider/hooks folder or utils.
+
+🗂 Folder Structure Format
+
+Use:
+
+src/
+  screens/
+  components/
+  navigation/
+  hooks/
+  context/
+  utils/
+  theme/
+
+🧠 What This App Must Feel Like
+
+Clean
+
+Calm
+
+Premium
+
+Serious productivity
+
+Not childish
+
+Not distracting
+
+Encourages user to study more
+
+✨ Generate all files with dummy placeholders and real navigation.
+
+The app should run fully with mock data even before backend is connected.

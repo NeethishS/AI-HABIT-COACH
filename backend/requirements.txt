@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+joblib
+scikit-learn
+pandas
+numpy
+supabase
+python-dotenv
+openai
+google-generativeai
+sentry-sdk[fastapi]
+pytest
+pytest-asyncio
+pytest-cov
+httpx

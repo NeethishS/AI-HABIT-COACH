@@ -1,0 +1,26 @@
+API Response Status: 200
+
+Full Response Data:
+{
+  "topic": "Programming",
+  "questions": [
+    {
+      "id": "prog_1",
+      "question": "What does DRY stand for?",
+      "options": [
+        "Don't Repeat Yourself",
+        "Do Repeat Yourself",
+        "Data Redundancy Yield",
+        "Don't Return Yield"
+      ],
+      "correct_answer": 0
+    }
+  ]
+}
+
+First Question Analysis:
+ID: prog_1
+Question: What does DRY stand for?
+Options: ["Don't Repeat Yourself", 'Do Repeat Yourself', 'Data Redundancy Yield', "Don't Return Yield"]
+correct_answer: 0 (Type: <class 'int'>)
+correctAnswer: None (Type: <class 'NoneType'>)
